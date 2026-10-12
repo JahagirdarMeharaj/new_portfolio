@@ -1,0 +1,9 @@
+{
+  "name": "meharaj-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js test scripts for a Spring Boot portfolio with a vanilla HTML, CSS, and JavaScript frontend.",
+  "scripts": {
+    "test": "node --test"
+  }
+}

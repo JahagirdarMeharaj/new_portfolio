@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meharaj Jahagirdar | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Meharaj Jahagirdar, a Java and Full Stack Developer skilled in Core Java, Spring, JDBC, SQL, and web development."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/variables.css" />
+    <link rel="stylesheet" href="/assets/css/global.css" />
+  </head>
+
+  <body>
+    <site-header></site-header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Java developer <span aria-hidden="true">/</span> full stack</span>
+            <h1 aria-label="Meharaj Jahagirdar">
+              <span>Meharaj</span>
+              <span class="highlight">Jahagirdar</span>
+            </h1>
+            <p class="hero-summary">
+              Computer Science Engineering graduate building practical Java applications with Core Java, Spring, JDBC,
+              and SQL—alongside responsive web experiences.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="pages/projects.html">Explore selected work</a>
+              <a class="btn btn-secondary" href="pages/contact.html">Get in touch</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-card">
+              <img class="profile-image" src="/assets/images/myimg.png" alt="Portrait of Meharaj" />
+            </div>
+            <div class="hero-index">
+              <span>Java &amp; Full Stack Developer</span>
+              <span>01 / 03</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section strengths-section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">The approach</span>
+              <h2>Engineering with purpose.</h2>
+            </div>
+            <p>
+              Core Java, Spring, databases, and frontend fundamentals for complete, user-focused applications.
+            </p>
+          </div>
+
+          <div class="card-grid" data-skill-cards></div>
+        </div>
+      </section>
+    </main>
+
+    <site-footer></site-footer>
+
+    <script defer src="/assets/js/navigation.js"></script>
+    <script defer src="/assets/js/data/skills.js"></script>
+    <script defer src="/assets/js/components/navbar.js"></script>
+    <script defer src="/assets/js/components/footer.js"></script>
+    <script defer src="/assets/js/main.js"></script>
+  </body>
+</html>

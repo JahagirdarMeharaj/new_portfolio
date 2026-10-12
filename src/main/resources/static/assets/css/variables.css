@@ -1,0 +1,17 @@
+:root {
+  color-scheme: dark;
+  --bg: #050505;
+  --surface: #101010;
+  --surface-raised: #171717;
+  --text: #f4f4f1;
+  --muted: #92928e;
+  --subtle: #666662;
+  --line: rgba(244, 244, 241, 0.14);
+  --line-strong: rgba(244, 244, 241, 0.28);
+  --white: #fff;
+  --radius-pill: 999px;
+  --radius-card: 22px;
+  --container: 1240px;
+  --page-gutter: clamp(1.25rem, 5vw, 5rem);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Meharaj Jahagirdar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/variables.css" />
+    <link rel="stylesheet" href="/assets/css/global.css" />
+  </head>
+
+  <body>
+    <site-header></site-header>
+
+    <main>
+      <section class="page-banner">
+        <div class="container">
+          <span class="eyebrow">Contact</span>
+          <h1>Have something in mind?</h1>
+          <p>For collaborations, questions, or just to say hello, drop me a note.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-grid">
+          <aside class="contact-card">
+            <h3>Reach out</h3>
+            <p>For Java development opportunities, full-stack projects, or collaboration, feel free to get in touch.</p>
+
+            <ul class="contact-list">
+              <li><a href="mailto:jmmeharaj313@gmail.com">jmmeharaj313@gmail.com</a></li>
+              <li><a href="tel:+917744872874">+91 77448 72874</a></li>
+              <li><a href="https://linkedin.com/in/meharaj" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+              <li><a href="https://github.com/Mr-Jahagirdar" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            </ul>
+          </aside>
+
+          <div class="form-card">
+            <h3>Send a message</h3>
+            <form data-contact-form novalidate>
+              <div class="form-fields">
+                <div class="input-row">
+                  <label>
+                    Name
+                    <input type="text" name="name" placeholder="Your name" aria-describedby="name-error" required />
+                    <small class="field-error" id="name-error" data-error-for="name"></small>
+                  </label>
+                  <label>
+                    Phone
+                    <input type="tel" name="mobile" placeholder="10-digit mobile" aria-describedby="mobile-error" pattern="[0-9]{10}" maxlength="10" />
+                    <small class="field-error" id="mobile-error" data-error-for="mobile"></small>
+                  </label>
+                </div>
+
+                <label>
+                  Email
+                  <input type="email" name="email" placeholder="Your email" aria-describedby="email-error" required />
+                  <small class="field-error" id="email-error" data-error-for="email"></small>
+                </label>
+
+                <label>
+                  Message
+                  <textarea name="message" placeholder="Tell me about your project" aria-describedby="message-error" required></textarea>
+                  <small class="field-error" id="message-error" data-error-for="message"></small>
+                </label>
+
+                <p class="form-status" data-form-status aria-live="polite"></p>
+                <button class="btn btn-primary" type="submit">Send Message</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <site-footer></site-footer>
+
+    <script defer src="/assets/js/navigation.js"></script>
+    <script defer src="/assets/js/components/navbar.js"></script>
+    <script defer src="/assets/js/components/footer.js"></script>
+    <script defer src="/assets/js/utils/validation.js"></script>
+    <script defer src="/assets/js/services/contact-service.js"></script>
+    <script defer src="/assets/js/main.js"></script>
+  </body>
+</html>
